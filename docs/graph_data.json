@@ -11,6 +11,16 @@
       "val": 8.788256777142879
     },
     {
+      "id": "36225-guide",
+      "language": "HTML",
+      "color": "#e34c26",
+      "description": "Unofficial 36-225 study guide",
+      "stars": 0,
+      "url": "https://github.com/Indiguana/36225-guide",
+      "topics": [],
+      "val": 7.482463782055328
+    },
+    {
       "id": "ComputerVision-Calorie-Tracker",
       "language": "Jupyter Notebook",
       "color": "#DA5B0B",
@@ -134,6 +144,18 @@
   "links": [
     {
       "source": "07280-guide",
+      "target": "36225-guide",
+      "weight": 1,
+      "label": "HTML"
+    },
+    {
+      "source": "07280-guide",
+      "target": "fobb-guide",
+      "weight": 1,
+      "label": "HTML"
+    },
+    {
+      "source": "36225-guide",
       "target": "fobb-guide",
       "weight": 1,
       "label": "HTML"
